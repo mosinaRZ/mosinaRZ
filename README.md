@@ -1,6 +1,6 @@
 # CENNA
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=To+the+Mooooooooooooooooooooooooooooooooooooooooonnn!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=2000&color=0A5718&width=435&lines=To+The+Moooooooooooooonnn!)](https://git.io/typing-svg)
 
 ### SOFTWARE ENGINEER
 **Android Development · Backend Engineering · Software Architecture**
