@@ -11,7 +11,7 @@ Building reliable software, designing clean systems, and turning ideas into real
 
 ---
 
-## ENGINEERING PROFILE
+## PROFILE
 
 I'm a Software Engineer focused on building modern Android applications and reliable backend systems.
 
