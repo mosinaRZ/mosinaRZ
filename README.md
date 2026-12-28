@@ -1,22 +1,28 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# CENNA
+CENNA
 
-### SOFTWARE ENGINEER
+SOFTWARE ENGINEER
 
-**Android Development · Backend Engineering · Software Architecture**
+Android Development · Backend Engineering · Software Architecture
 
 Building reliable software, designing clean systems, and turning ideas into real products.
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/mosinaRZ](https://github.com/mosinaRZ)"> \<img src="[https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://cidna.ir](https://cidna.ir)"> \<img src="[https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/xs1n4](https://instagram.com/xs1n4)"> \<img src="[https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+<a href="https://github.com/mosinaRZ">
+<img src="https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://cidna.ir">
+<img src="https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://instagram.com/xs1n4">
+<img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
----
-
-## 01 / ENGINEERING PROFILE
+01 / ENGINEERING PROFILE
 
 I'm a Software Engineer focused on building modern Android applications and reliable backend systems.
 
@@ -24,141 +30,165 @@ My work combines native Android development with backend engineering, emphasizin
 
 I enjoy working across the entire development lifecycle — from system architecture and database design to application interfaces and deployment.
 
-**My engineering interests:**
+My engineering interests:
 
-- Native Android application development
-- Backend engineering with Go
-- Clean Architecture and MVVM
-- Database design and data synchronization
-- RESTful API development
-- Offline-first application architecture
-- Software performance and reliability
+Native Android application development
 
----
+Backend engineering with Go
 
-## 02 / TECHNICAL EXPERTISE
+Clean Architecture and MVVM
 
-### Programming Languages
+Database design and data synchronization
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=kotlin,go,java](https://skillicons.dev/icons?i=kotlin,go,java)" />
-\</p>
+RESTful API development
 
-### Android Development
+Offline-first application architecture
 
-\<p> \<img src="[https://skillicons.dev/icons?i=androidstudio,gradle](https://skillicons.dev/icons?i=androidstudio,gradle)" /> \</p>
+Software performance and reliability
 
-`Kotlin` · `Jetpack Compose` · `Room` · `MVVM` · `Clean Architecture`
+02 / TECHNICAL EXPERTISE
 
-### Backend & Databases
+Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=go,mongodb,mysql,redis](https://skillicons.dev/icons?i=go,mongodb,mysql,redis)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=kotlin,go,java" />
+</p>
 
-`Go` · `REST APIs` · `MongoDB` · `SQL` · `Data Synchronization`
+Android Development
 
-### Tools & Infrastructure
+<p>
+<img src="https://skillicons.dev/icons?i=androidstudio,gradle" />
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode](https://skillicons.dev/icons?i=git,github,docker,linux,vscode)\` />
-\</p>
+Kotlin · Jetpack Compose · Room · MVVM · Clean Architecture
 
-`Git` · `GitHub` · `Docker` · `Linux` · `Gradle`
+Backend & Databases
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=go,mongodb,mysql,redis" />
+</p>
 
-## 03 / SELECTED PROJECTS
+Go · REST APIs · MongoDB · SQL · Data Synchronization
 
-### 01. CIDNA — Personal Finance Management
+Tools & Infrastructure
 
-\<a href="[https://github.com/mosinaRZ/BudgetManagement](https://github.com/mosinaRZ/BudgetManagement)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode` />
+</p>
+
+Git · GitHub · Docker · Linux · Gradle
+
+03 / SELECTED PROJECTS
+
+01. CIDNA — Personal Finance Management
+
+<a href="https://github.com/mosinaRZ/BudgetManagement">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 A modern, open-source Android finance application designed to simplify personal financial management.
 
-**Core capabilities**
+Core capabilities
 
-- Expense and income tracking
-- Budget and savings goal management
-- Debt management
-- Jalali calendar and Toman support
-- Offline-first experience
-- Encrypted data synchronization
+Expense and income tracking
 
-**Technology Stack**
+Budget and savings goal management
 
-`Kotlin` `Jetpack Compose` `Room` `Go`
+Debt management
 
----
+Jalali calendar and Toman support
 
-### 02. SHOP MANAGEMENT — Inventory System
+Offline-first experience
 
-\<a href="[https://github.com/mosinaRZ/shopManagement](https://github.com/mosinaRZ/shopManagement)">
-\<img src="[https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+Encrypted data synchronization
+
+Technology Stack
+
+Kotlin Jetpack Compose Room Go
+
+02. SHOP MANAGEMENT — Inventory System
+
+<a href="https://github.com/mosinaRZ/shopManagement">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-408A71?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 An Android-based shop and inventory management application built with modern development practices.
 
-**Engineering highlights**
+Engineering highlights
 
-- Modular and maintainable architecture
-- Offline-first application design
-- Dependency injection
-- Local database management
-- Declarative user interface
+Modular and maintainable architecture
 
-**Technology Stack**
+Offline-first application design
 
-`Kotlin` `Jetpack Compose` `Hilt` `Room` `Clean Architecture`
+Dependency injection
 
----
+Local database management
 
-## 04 / PROJECT GALLERY
+Declarative user interface
 
-\<div align="center"> \<table> \<tr> \<td align="center" width="50%"> \<strong>CIDNA\</strong> \<br/>\<br/> \<img src="./assets/cidna-preview\.png" width="100%" alt="Cidna project preview" /> \</td> \<td align="center" width="50%"> \<strong>SHOP MANAGEMENT\</strong> \<br/>\<br/> \<img src="./assets/shop-management-preview\.png" width="100%" alt="Shop Management project preview" /> \</td> \</tr> \</table> \</div>
+Technology Stack
 
----
+Kotlin Jetpack Compose Hilt Room Clean Architecture
 
-## 05 / CURRENT FOCUS
+04 / PROJECT GALLERY
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<strong>CIDNA</strong>
+<br/><br/>
+<img src="./assets/cidna-preview.png" width="100%" alt="Cidna project preview" />
+</td>
+<td align="center" width="50%">
+<strong>SHOP MANAGEMENT</strong>
+<br/><br/>
+<img src="./assets/shop-management-preview.png" width="100%" alt="Shop Management project preview" />
+</td>
+</tr>
+</table>
+</div>
+
+05 / CURRENT FOCUS
 
 Currently investing time in:
 
-- Building robust Android applications with Kotlin and Jetpack Compose.
-- Developing backend services and synchronization systems with Go.
-- Improving software architecture and engineering practices.
-- Exploring scalable database and infrastructure solutions.
-- Creating polished, accessible, and reliable user experiences.
+Building robust Android applications with Kotlin and Jetpack Compose.
 
----
+Developing backend services and synchronization systems with Go.
 
-## 06 / GITHUB STATISTICS
+Improving software architecture and engineering practices.
 
-\<div align="center">
+Exploring scalable database and infrastructure solutions.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mosinaRZ&show_icons=true&hide_border=true&theme=transparent&title_color=408A71&icon_color=408A71&text_color=9CA3AF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mosinaRZ\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=408A71\&icon_color=408A71\&text_color=9CA3AF\&rank_icon=github)" />
+Creating polished, accessible, and reliable user experiences.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mosinaRZ&layout=compact&hide_border=true&theme=transparent&title_color=408A71&text_color=9CA3AF](https://github-readme-stats.vercel.app/api/top-langs/?username=mosinaRZ\&layout=compact\&hide_border=true\&theme=transparent\&title_color=408A71\&text_color=9CA3AF)" />
+06 / GITHUB STATISTICS
 
-\<br/>
+<div align="center">
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=mosinaRZ&theme=transparent&hide_border=true&ring=408A71&fire=408A71&currStreakLabel=408A71&sideLabels=9CA3AF&dates=9CA3AF](https://streak-stats.demolab.com?user=mosinaRZ\&theme=transparent\&hide_border=true\&ring=408A71\&fire=408A71\&currStreakLabel=408A71\&sideLabels=9CA3AF\&dates=9CA3AF)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mosinaRZ&show_icons=true&hide_border=true&theme=transparent&title_color=408A71&icon_color=408A71&text_color=9CA3AF&rank_icon=github" />
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mosinaRZ&layout=compact&hide_border=true&theme=transparent&title_color=408A71&text_color=9CA3AF" />
 
----
+<br/>
 
-## 07 / CONNECT
+<img width="70%" src="https://streak-stats.demolab.com?user=mosinaRZ&theme=transparent&hide_border=true&ring=408A71&fire=408A71&currStreakLabel=408A71&sideLabels=9CA3AF&dates=9CA3AF" />
 
-\<div align="center">
+</div>
 
-**Open to interesting engineering challenges and meaningful collaborations.**
+07 / CONNECT
 
-\<a href="[https://github.com/mosinaRZ](https://github.com/mosinaRZ)">GitHub\</a> ·
-\<a href="[https://cidna.ir](https://cidna.ir)">Website\</a> ·
-\<a href="[https://instagram.com/xs1n4](https://instagram.com/xs1n4)">Instagram\</a>
+<div align="center">
 
-\<br/>\<br/>
+Open to interesting engineering challenges and meaningful collaborations.
 
-*Build with purpose. Engineer with precision.*
+<a href="https://github.com/mosinaRZ">GitHub</a> ·
+<a href="https://cidna.ir">Website</a> ·
+<a href="https://instagram.com/xs1n4">Instagram</a>
 
-\</div>
+<br/><br/>
+
+Build with purpose. Engineer with precision.
+
+</div>
