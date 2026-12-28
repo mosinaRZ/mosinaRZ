@@ -1,4 +1,4 @@
-پ<div align="center">
+&#x20;\<div align="center">
 
 # CENNA
 
@@ -10,15 +10,7 @@ Building reliable software, designing clean systems, and turning ideas into real
 
 \<br/>
 
-\<a href="[https://github.com/mosinaRZ](https://github.com/mosinaRZ)">
-\<img src="[https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://cidna.ir](https://cidna.ir)">
-\<img src="[https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="[https://instagram.com/xs1n4](https://instagram.com/xs1n4)">
-\<img src="[https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-\</a>
+\<a href="[https://github.com/mosinaRZ](https://github.com/mosinaRZ)"> \<img src="[https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://cidna.ir](https://cidna.ir)"> \<img src="[https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/xs1n4](https://instagram.com/xs1n4)"> \<img src="[https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
 
 \</div>
 
@@ -54,17 +46,13 @@ I enjoy working across the entire development lifecycle — from system architec
 
 ### Android Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=androidstudio,gradle](https://skillicons.dev/icons?i=androidstudio,gradle)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=androidstudio,gradle](https://skillicons.dev/icons?i=androidstudio,gradle)" /> \</p>
 
 `Kotlin` · `Jetpack Compose` · `Room` · `MVVM` · `Clean Architecture`
 
 ### Backend & Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=go,mongodb,mysql,redis](https://skillicons.dev/icons?i=go,mongodb,mysql,redis)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=go,mongodb,mysql,redis](https://skillicons.dev/icons?i=go,mongodb,mysql,redis)" /> \</p>
 
 `Go` · `REST APIs` · `MongoDB` · `SQL` · `Data Synchronization`
 
