@@ -1,4 +1,4 @@
-```markdown
+markdown
 <div align="center">
 
 # Cenna
@@ -66,4 +66,3 @@ Modern Android application for shop and inventory management.
 *Less complexity. Better engineering.*
 
 </div>
-```
