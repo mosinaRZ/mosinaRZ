@@ -1,5 +1,7 @@
 # CENNA
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=To the Moooooooooooooooooooooooooooon!)](https://git.io/typing-svg)
+
 ### SOFTWARE ENGINEER
 **Android Development · Backend Engineering · Software Architecture**
 
@@ -8,7 +10,6 @@ Building reliable software, designing clean systems, and turning ideas into real
 [![GitHub](https://img.shields.io/badge/GitHub-mosinaRZ-181717?style=for-the-badge&logo=github)](https://github.com/mosinaRZ)
 [![Website](https://img.shields.io/badge/Website-cidna.ir-408A71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cidna.ir)
 [![Instagram](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/xs1n4)
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hallo)](https://git.io/typing-svg)
 
 ---
 
